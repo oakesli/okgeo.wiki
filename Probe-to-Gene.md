@@ -11,7 +11,7 @@ Open the [dataset details page](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?a
 
 **Step 2: Extract the Series Matrix File**
 
-After downloading and extracting `GSE8894_series_matrix.txt.gz`, we find that the ``Series Matrix File is not the gene expression profile file. The row names are not gene IDs but probe IDs. How can we convert probe IDs to gene IDs?
+After downloading and extracting `GSE8894_series_matrix.txt.gz`, we find that the `Series Matrix File` is not the gene expression profile file. The row names are not gene IDs but probe IDs. How can we convert probe IDs to gene IDs?
 
 ![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/probe-file.png)
 
