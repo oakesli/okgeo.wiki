@@ -36,6 +36,7 @@ However, not all platforms provide annotation tables on GEO. Even if they do, we
 GEO provides details about the manufacturer. Using a search engine, we can find the manufacturer's platform details page, where the annotation file is usually available. For example, for `GPL570`, we can search for its name,` Affymetrix Human Genome U133 Plus 2.0 Array`.
 
 ![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/manufacturer-platform-detail.png)
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/manufacturer-annotation-file.png)
 
 **Step 4: Convert Probe IDs to Gene IDs**
 
