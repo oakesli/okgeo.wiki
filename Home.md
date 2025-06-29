@@ -1,5 +1,3 @@
-# OkGEO: A GUI tool that helps you analyze GEO data easier
-
 ## Features
 
 1. [Convert probe IDs to gene IDs](Probe-to-Gene)
