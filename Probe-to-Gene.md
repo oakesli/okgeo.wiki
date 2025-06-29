@@ -6,6 +6,8 @@ Below, I will use a non-small cell lung cancer dataset [GSE8894](https://www.ncb
 
 Open the [dataset details page](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8894), scroll to the bottom under `Download family`, find `Series Matrix File(s)`, click it, and download the file named `xxx_series_matrix.txt.gz`.
 
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/1.png)
+
 **Step 2: Extract the Series Matrix File**
 
 After downloading and extracting `GSE8894_series_matrix.txt.gz`, we find that the ``Series Matrix File is not the gene expression profile file. The row names are not gene IDs but probe IDs. How can we convert probe IDs to gene IDs?
