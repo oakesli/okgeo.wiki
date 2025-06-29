@@ -2,8 +2,8 @@
 
 ## Features
 
-1. Convert probe IDs to gene IDs
-2. Extract phenotypic information from the Series Matrix file
+1. [Convert probe IDs to gene IDs](Probe to Gene)
+2. [Extract phenotypic information from the Series Matrix file](Phenotype)
 
 In addition, `OkGEO` supports both Chinese and English languages, and is available for both `Windows` and `macOS` platforms.
 
