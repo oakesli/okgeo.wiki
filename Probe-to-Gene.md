@@ -49,10 +49,15 @@ Here, I introduce a tool I developed called OkGEO. It is a graphical interface s
 The software is very easy to use:
 
 (1) Select a probe file, in this case, `GSE8894_series_matrix.txt`;
+
 (2) Select an annotation file, in this case, `GPL570-55999.txt`;
+
 (3) Choose which column in the annotation file contains the gene ID, in this case, `Column 11`;
+
 (4) Select the aggregation method when multiple probe IDs correspond to one gene ID, in this case, `Mean`;
+
 (5) Choose an output file;
+
 (6) Click `Convert` to instantly transform probe IDs into gene IDs.
 
 ![](https://github.com/oakesli/static/blob/main/projects/okgeo/probe-to-gene/probe-to-gene.png)
