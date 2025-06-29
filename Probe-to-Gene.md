@@ -6,11 +6,14 @@ Below, I will use a non-small cell lung cancer dataset [GSE8894](https://www.ncb
 
 Open the [dataset details page](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8894), scroll to the bottom under `Download family`, find `Series Matrix File(s)`, click it, and download the file named `xxx_series_matrix.txt.gz`.
 
-![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/1.png)
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/series-detail.png)
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/download-series-matrix-file.png)
 
 **Step 2: Extract the Series Matrix File**
 
 After downloading and extracting `GSE8894_series_matrix.txt.gz`, we find that the ``Series Matrix File is not the gene expression profile file. The row names are not gene IDs but probe IDs. How can we convert probe IDs to gene IDs?
+
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/probe-file.png)
 
 As mentioned earlier, a probe uniquely corresponds to a gene. Using this mapping relationship, we can convert probe IDs to gene IDs. Typically, this mapping is stored in the platform annotation file.
 
@@ -20,13 +23,19 @@ As mentioned earlier, a probe uniquely corresponds to a gene. Using this mapping
 
 On the [dataset details page](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE8894), under the platform section, we can see the platform used for this dataset (i.e., the type of gene chip). Clicking this link takes us to the [platform details page](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL570).
 
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/series-detail-platform.png)
+
 On the platform details page, there is a `Data table` entry. The first column of this table is usually the probe ID. If we can find a column like `Gene Symbol` in this table, we can obtain the mapping between probe IDs and gene IDs. Click `Download full table` to download it.
+
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/platform-detail.png)
 
 However, not all platforms provide annotation tables on GEO. Even if they do, we might not find a column like `Gene Symbol`. What then? Another approach is to download the annotation file from the chip manufacturer's website.
 
 (2) Method 2: Download from the Manufacturer's Website
 
 GEO provides details about the manufacturer. Using a search engine, we can find the manufacturer's platform details page, where the annotation file is usually available. For example, for `GPL570`, we can search for its name,` Affymetrix Human Genome U133 Plus 2.0 Array`.
+
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/manufacturer-platform-detail.png)
 
 **Step 4: Convert Probe IDs to Gene IDs**
 
@@ -44,3 +53,6 @@ The software is very easy to use:
 (4) Select the aggregation method when multiple probe IDs correspond to one gene ID, in this case, `Mean`;
 (5) Choose an output file;
 (6) Click `Convert` to instantly transform probe IDs into gene IDs.
+
+![](https://github.com/oakesli/static/blob/main/projects/okgeo/probe-to-gene/probe-to-gene.png)
+![](https://raw.githubusercontent.com/oakesli/static/refs/heads/main/projects/okgeo/probe-to-gene/gene-expression-profile-file.png)
